@@ -1,0 +1,8 @@
+tools and technologies used in this project.
+fast api to build python rest api
+uvicorn server
+tinyllam : ollama's large language model
+chroma db: store embeddings and perform semantic search. find relevant context document
+vs code: ide to write code
+swagger: for accessing rest api
+
